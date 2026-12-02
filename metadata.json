@@ -1,0 +1,6 @@
+{
+  "name": "Gerador de Tokens AES",
+  "description": "Gerador e validador de tokens AES-CBC com derivação SHA-256 compatível com CryptoHelper.java e SessionManager.java.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
